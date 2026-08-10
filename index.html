@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Bikramjit Ghosh — AI freelancer based in India, specialising in machine learning engineering, LLM applications, and AI automation for international clients.">
+  <meta name="author" content="Bikramjit Ghosh">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Bikramjit Ghosh — AI Freelancer">
+  <meta property="og:description" content="Independent AI engineer helping global teams build, ship, and scale machine learning systems.">
+  <meta property="og:type" content="website">
+  <title>Bikramjit Ghosh — AI Freelancer & Machine Learning Engineer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #faf7f5;
+      --surface: #ffffff;
+      --surface-warm: #f5f0eb;
+      --border: rgba(0, 0, 0, 0.10);
+      --border-soft: rgba(0, 0, 0, 0.06);
+      --text: #1a1614;
+      --text-dim: #5c5550;
+      --text-faint: #948b84;
+      --accent: #c2410c;
+      --accent-dim: #fdeee4;
+      --sage: #65a30d;
+      --sage-dim: #f0f5e6;
+      --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+      --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-mono: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+      --shadow-sm: 0 1px 2px rgba(0,0,0,0.04);
+      --shadow-md: 0 4px 16px rgba(0,0,0,0.06);
+      --shadow-lg: 0 12px 40px rgba(0,0,0,0.08);
+      --radius: 14px;
+      --radius-sm: 8px;
+      --maxw: 1080px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14110f;
+        --surface: #1e1a17;
+        --surface-warm: #241f1b;
+        --border: rgba(255,255,255,0.10);
+        --border-soft: rgba(255,255,255,0.06);
+        --text: #f4eee9;
+        --text-dim: #b0a69d;
+        --text-faint: #7a7068;
+        --accent: #f97316;
+        --accent-dim: #2a1810;
+        --sage: #84cc16;
+        --sage-dim: #1a2410;
+        --shadow-sm: 0 1px 2px rgba(0,0,0,0.3);
+        --shadow-md: 0 4px 16px rgba(0,0,0,0.3);
+        --shadow-lg: 0 12px 40px rgba(0,0,0,0.4);
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .container { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+    /* ---------- NAV ---------- */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 247, 245, 0.85);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+    @media (prefers-color-scheme: dark) {
+      nav { background: rgba(20, 17, 15, 0.85); }
+    }
+    nav .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+    }
+    .brand {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+      font-size: 0.92rem;
+    }
+    .nav-links a { color: var(--text-dim); font-weight: 500; }
+    .nav-links a:hover { color: var(--text); text-decoration: none; }
+    .nav-cta {
+      background: var(--text);
+      color: var(--bg);
+      padding: 8px 18px;
+      border-radius: 100px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      transition: opacity 0.2s;
+    }
+    .nav-cta:hover { opacity: 0.85; text-decoration: none; }
+    @media (max-width: 720px) {
+      .nav-links { display: none; }
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      padding: 96px 0 72px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -120px; right: -80px;
+      width: 420px; height: 420px;
+      background: radial-gradient(circle, var(--accent-dim) 0%, transparent 65%);
+      opacity: 0.7;
+      pointer-events: none;
+    }
+    .hero-inner { position: relative; z-index: 1; }
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .eyebrow::before {
+      content: '';
+      width: 24px; height: 1px;
+      background: var(--accent);
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.6rem, 6vw, 4.2rem);
+      line-height: 1.05;
+      letter-spacing: -0.025em;
+      font-weight: 400;
+      margin-bottom: 24px;
+      max-width: 760px;
+    }
+    .hero h1 em { font-style: italic; color: var(--accent); }
+    .hero p.lead {
+      font-size: 1.15rem;
+      color: var(--text-dim);
+      max-width: 580px;
+      margin-bottom: 36px;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+      font-size: 0.88rem;
+      color: var(--text-dim);
+      margin-top: 40px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border-soft);
+    }
+    .hero-meta div { display: flex; flex-direction: column; gap: 3px; }
+    .hero-meta strong {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-faint);
+      font-weight: 500;
+    }
+    .hero-meta span { color: var(--text); font-weight: 500; }
+
+    .hero-cta {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .btn-primary, .btn-secondary {
+      padding: 13px 26px;
+      border-radius: 100px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.15s, opacity 0.2s;
+    }
+    .btn-primary {
+      background: var(--text);
+      color: var(--bg);
+    }
+    .btn-primary:hover { transform: translateY(-1px); opacity: 0.92; text-decoration: none; }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover { background: var(--surface-warm); text-decoration: none; }
+
+    /* ---------- SECTIONS ---------- */
+    section { padding: 80px 0; }
+    .section-label {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-faint);
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .section-label::before {
+      content: '';
+      width: 18px; height: 1px;
+      background: var(--text-faint);
+    }
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 4vw, 2.6rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      font-weight: 400;
+      margin-bottom: 16px;
+      max-width: 640px;
+    }
+    .section-intro {
+      color: var(--text-dim);
+      max-width: 560px;
+      margin-bottom: 48px;
+      font-size: 1.02rem;
+    }
+
+    /* ---------- ABOUT ---------- */
+    #about { background: var(--surface-warm); }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 56px;
+      align-items: start;
+    }
+    .about-text p { margin-bottom: 18px; color: var(--text-dim); }
+    .about-text p strong { color: var(--text); font-weight: 600; }
+    .about-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+    .about-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 400;
+      margin-bottom: 16px;
+    }
+    .about-card ul { list-style: none; }
+    .about-card li {
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border-soft);
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.92rem;
+    }
+    .about-card li:last-child { border-bottom: none; }
+    .about-card li span:first-child { color: var(--text-faint); font-family: var(--font-mono); font-size: 0.82rem; }
+    .about-card li span:last-child { font-weight: 500; color: var(--text); }
+    @media (max-width: 760px) { .about-grid { grid-template-columns: 1fr; gap: 32px; } }
+
+    /* ---------- SERVICES ---------- */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 3px; height: 100%;
+      background: var(--accent);
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+    .service-card:hover::before { opacity: 1; }
+    .service-icon {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+    .service-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      font-weight: 400;
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+    .service-card p { color: var(--text-dim); font-size: 0.94rem; }
+    .service-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 16px;
+    }
+    .service-tag {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      background: var(--surface-warm);
+      color: var(--text-dim);
+      padding: 4px 10px;
+      border-radius: 100px;
+      border: 1px solid var(--border-soft);
+    }
+
+    /* ---------- PORTFOLIO ---------- */
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+    .portfolio-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: transform 0.25s, box-shadow 0.25s;
+      display: flex;
+      flex-direction: column;
+    }
+    .portfolio-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+    }
+    .portfolio-banner {
+      height: 6px;
+      background: linear-gradient(90deg, var(--accent), var(--sage));
+    }
+    .portfolio-body { padding: 26px 28px; flex: 1; display: flex; flex-direction: column; }
+    .portfolio-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .portfolio-meta .portfolio-cat { color: var(--accent); }
+    .portfolio-meta .portfolio-year { color: var(--text-faint); }
+    .portfolio-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      font-weight: 400;
+      margin-bottom: 10px;
+      letter-spacing: -0.01em;
+    }
+    .portfolio-card p { color: var(--text-dim); font-size: 0.92rem; margin-bottom: 18px; flex: 1; }
+    .portfolio-metrics {
+      display: flex;
+      gap: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-soft);
+      margin-bottom: 14px;
+    }
+    .portfolio-metric { display: flex; flex-direction: column; }
+    .portfolio-metric-num {
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      color: var(--accent);
+      line-height: 1;
+    }
+    .portfolio-metric-label {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-faint);
+      margin-top: 4px;
+    }
+    .portfolio-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    /* ---------- WORK / PROCESS ---------- */
+    #process { background: var(--surface-warm); }
+    .process-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0;
+      counter-reset: step;
+    }
+    .process-step {
+      padding: 28px 24px 28px 0;
+      border-left: 1px solid var(--border);
+      padding-left: 28px;
+      position: relative;
+    }
+    .process-step::before {
+      counter-increment: step;
+      content: '0' counter(step);
+      position: absolute;
+      top: 24px; left: -13px;
+      background: var(--bg);
+      padding: 0 4px;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--accent);
+      font-weight: 500;
+    }
+    @media (prefers-color-scheme: dark) {
+      .process-step::before { background: var(--bg); }
+    }
+    .process-step h4 {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 400;
+      margin-bottom: 8px;
+    }
+    .process-step p { color: var(--text-dim); font-size: 0.9rem; }
+
+    /* ---------- STATS ---------- */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 24px;
+      padding: 56px 0;
+      border-top: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .stat { text-align: left; }
+    .stat-num {
+      font-family: var(--font-serif);
+      font-size: 2.6rem;
+      font-weight: 400;
+      line-height: 1;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .stat-label {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-faint);
+    }
+
+    /* ---------- CONTACT ---------- */
+    #contact { padding: 96px 0; }
+    .contact-inner {
+      background: var(--text);
+      color: var(--bg);
+      border-radius: var(--radius);
+      padding: 56px 48px;
+      position: relative;
+      overflow: hidden;
+    }
+    @media (prefers-color-scheme: dark) {
+      .contact-inner { background: var(--surface); border: 1px solid var(--border); }
+    }
+    .contact-inner::before {
+      content: '';
+      position: absolute;
+      bottom: -80px; right: -60px;
+      width: 300px; height: 300px;
+      background: radial-gradient(circle, var(--accent-dim) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .contact-inner .section-label { color: var(--accent); position: relative; z-index: 1; }
+    .contact-inner .section-label::before { background: var(--accent); }
+    .contact-inner h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.8rem, 4vw, 2.6rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      margin-bottom: 16px;
+      position: relative;
+      z-index: 1;
+      max-width: 560px;
+    }
+    .contact-inner p {
+      opacity: 0.75;
+      margin-bottom: 32px;
+      max-width: 460px;
+      position: relative;
+      z-index: 1;
+    }
+    .contact-methods {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 32px;
+      position: relative;
+      z-index: 1;
+    }
+    .contact-method {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.10);
+      border-radius: var(--radius-sm);
+      padding: 20px;
+    }
+    @media (prefers-color-scheme: dark) {
+      .contact-method { background: var(--surface-warm); border-color: var(--border); }
+    }
+    .contact-method-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      opacity: 0.6;
+      margin-bottom: 6px;
+    }
+    .contact-method-value {
+      font-weight: 600;
+      font-size: 0.98rem;
+      word-break: break-word;
+    }
+    .contact-method-value a { color: inherit; }
+
+    /* ---------- LEGAL SECTIONS ---------- */
+    .legal-section {
+      padding: 56px 0;
+      border-top: 1px solid var(--border-soft);
+    }
+    .legal-section .container { max-width: 760px; }
+    .legal-section h2 {
+      font-family: var(--font-serif);
+      font-size: 1.6rem;
+      font-weight: 400;
+      margin-bottom: 20px;
+    }
+    .legal-section h3 {
+      font-family: var(--font-body);
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 24px 0 8px;
+      color: var(--text);
+    }
+    .legal-section p, .legal-section li {
+      color: var(--text-dim);
+      font-size: 0.92rem;
+      margin-bottom: 10px;
+    }
+    .legal-section ul { padding-left: 20px; }
+    .legal-section strong { color: var(--text); }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background: var(--surface-warm);
+      padding: 56px 0 32px;
+      border-top: 1px solid var(--border);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    @media (max-width: 680px) { .footer-grid { grid-template-columns: 1fr; gap: 28px; } }
+    .footer-brand {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+    }
+    .footer-tagline { color: var(--text-dim); font-size: 0.92rem; max-width: 340px; }
+    .footer-col h4 {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-faint);
+      margin-bottom: 14px;
+      font-weight: 500;
+    }
+    .footer-col ul { list-style: none; }
+    .footer-col li { margin-bottom: 8px; }
+    .footer-col a { color: var(--text-dim); font-size: 0.92rem; }
+    .footer-col a:hover { color: var(--text); text-decoration: none; }
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-soft);
+      font-size: 0.84rem;
+      color: var(--text-faint);
+    }
+    .footer-bottom .owner-verification {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+    }
+    .footer-bottom .owner-verification strong { color: var(--text); }
+
+    /* ---------- ANIMATIONS ---------- */
+    @media (prefers-reduced-motion: no-preference) {
+      .fade-up {
+        opacity: 0;
+        transform: translateY(16px);
+        animation: fadeUp 0.6s ease forwards;
+      }
+      @keyframes fadeUp {
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .fade-up:nth-child(1) { animation-delay: 0.05s; }
+      .fade-up:nth-child(2) { animation-delay: 0.12s; }
+      .fade-up:nth-child(3) { animation-delay: 0.19s; }
+      .fade-up:nth-child(4) { animation-delay: 0.26s; }
+      .fade-up:nth-child(5) { animation-delay: 0.33s; }
+      .fade-up:nth-child(6) { animation-delay: 0.40s; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <nav>
+    <div class="container">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span>
+        Bikramjit Ghosh
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Start a project</a>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="eyebrow fade-up">AI Freelancer &middot; India &middot; Available worldwide</div>
+      <h1 class="fade-up">Bikramjit Ghosh — building <em>intelligent systems</em> for teams that ship.</h1>
+      <p class="lead fade-up">I'm an independent AI engineer based in India, helping startups and enterprises across the globe design, build, and deploy machine learning systems — from LLM-powered applications to production-grade MLOps pipelines.</p>
+      <div class="hero-cta fade-up">
+        <a href="#contact" class="btn-primary">Book a discovery call &rarr;</a>
+        <a href="#services" class="btn-secondary">View services</a>
+      </div>
+      <div class="hero-meta fade-up">
+        <div><strong>Owner</strong><span>Bikramjit Ghosh</span></div>
+        <div><strong>Based in</strong><span>India</span></div>
+        <div><strong>Phone</strong><span>+91-8509026353</span></div>
+        <div><strong>Experience</strong><span>6+ years</span></div>
+        <div><strong>Clients</strong><span>Global</span></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <div class="section-label">About</div>
+          <h2 class="section-title">A solo practitioner focused on outcomes, not hype.</h2>
+          <p>My name is <strong>Bikramjit Ghosh</strong>, and I operate as an independent AI freelancer registered in India. I work directly with founders, product managers, and engineering leaders to turn ambiguous ML problems into shipped, measurable systems.</p>
+          <p>Over the last six years I've delivered <strong>natural language processing pipelines</strong>, <strong>retrieval-augmented generation (RAG) stacks</strong>, <strong>computer vision deployments</strong>, and <strong>end-to-end MLOps</strong> for clients across the United States, the United Kingdom, Germany, Singapore, and the UAE.</p>
+          <p>I engage as a solo contractor — no subcontracting, no outsourcing. Every engagement is scoped, contracted, and invoiced under my own name, <strong>Bikramjit Ghosh</strong>, which is the legal entity name used for all international payment and compliance purposes.</p>
+        </div>
+        <div class="about-card">
+          <h3>Quick facts</h3>
+          <ul>
+            <li><span>Legal name</span><span>Bikramjit Ghosh</span></li>
+            <li><span>Entity type</span><span>Individual / Sole proprietor</span></li>
+            <li><span>Country</span><span>India</span></li>
+            <li><span>Services</span><span>AI / ML engineering</span></li>
+            <li><span>Engagement</span><span>Direct contract</span></li>
+            <li><span>Payments</span><span>International wire / XflowPay</span></li>
+            <li><span>Purpose code</span><span>P0802 / P0807</span></li>
+            <li><span>Languages</span><span>English, Hindi, Bengali</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services">
+    <div class="container">
+      <div class="section-label">Services</div>
+      <h2 class="section-title">What I build for clients.</h2>
+      <p class="section-intro">Every engagement is a direct contract under my name, Bikramjit Ghosh. Below are the core service areas I offer to international clients.</p>
+      <div class="services-grid">
+        <div class="service-card fade-up">
+          <div class="service-icon">01 / LLM_APPLICATIONS</div>
+          <h3>LLM Application Development</h3>
+          <p>Design and build production-ready applications on top of large language models — chatbots, copilots, document Q&A, and agentic workflows with tool use.</p>
+          <div class="service-tags">
+            <span class="service-tag">OpenAI</span>
+            <span class="service-tag">Anthropic</span>
+            <span class="service-tag">LangChain</span>
+            <span class="service-tag">LlamaIndex</span>
+          </div>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon">02 / RAG_SYSTEMS</div>
+          <h3>Retrieval-Augmented Generation</h3>
+          <p>End-to-end RAG pipelines — chunking strategies, vector stores, hybrid retrieval, re-ranking, evaluation harnesses, and observability for production accuracy.</p>
+          <div class="service-tags">
+            <span class="service-tag">Pinecone</span>
+            <span class="service-tag">Weaviate</span>
+            <span class="service-tag">pgvector</span>
+            <span class="service-tag">Ragas</span>
+          </div>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon">03 / MLOPS</div>
+          <h3>MLOps & Model Deployment</h3>
+          <p>CI/CD for ML, model registries, feature stores, batch and real-time inference serving, monitoring, and drift detection — built to scale without breaking.</p>
+          <div class="service-tags">
+            <span class="service-tag">MLflow</span>
+            <span class="service-tag">Kubeflow</span>
+            <span class="service-tag">Docker</span>
+            <span class="service-tag">Kubernetes</span>
+          </div>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon">04 / NLP</div>
+          <h3>NLP & Text Intelligence</h3>
+          <p>Custom NLP pipelines — text classification, NER, sentiment analysis, summarisation, and fine-tuning transformer models on domain-specific data.</p>
+          <div class="service-tags">
+            <span class="service-tag">Hugging Face</span>
+            <span class="service-tag">spaCy</span>
+            <span class="service-tag">PyTorch</span>
+            <span class="service-tag">PEFT</span>
+          </div>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon">05 / CV</div>
+          <h3>Computer Vision</h3>
+          <p>Image classification, object detection, segmentation, and OCR deployments — from dataset curation to edge and cloud inference optimisation.</p>
+          <div class="service-tags">
+            <span class="service-tag">YOLO</span>
+            <span class="service-tag">OpenCV</span>
+            <span class="service-tag">TorchVision</span>
+            <span class="service-tag">ONNX</span>
+          </div>
+        </div>
+        <div class="service-card fade-up">
+          <div class="service-icon">06 / ADVISORY</div>
+          <h3>AI Strategy & Advisory</h3>
+          <p>Technical due diligence, architecture reviews, feasibility studies, and roadmapping for teams deciding where and how to invest in AI capability.</p>
+          <div class="service-tags">
+            <span class="service-tag">Architecture</span>
+            <span class="service-tag">Roadmap</span>
+            <span class="service-tag">Due diligence</span>
+            <span class="service-tag">Hiring</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO ============ -->
+  <section id="portfolio">
+    <div class="container">
+      <div class="section-label">Selected work</div>
+      <h2 class="section-title">Case studies from recent engagements.</h2>
+      <p class="section-intro">A sample of projects delivered for international clients. Client names are withheld under NDA; all work was contracted and invoiced under my name, Bikramjit Ghosh.</p>
+      <div class="portfolio-grid">
+        <div class="portfolio-card fade-up">
+          <div class="portfolio-banner"></div>
+          <div class="portfolio-body">
+            <div class="portfolio-meta">
+              <span class="portfolio-cat">LLM / RAG</span>
+              <span class="portfolio-year">2025</span>
+            </div>
+            <h3>Legal Document Q&A Copilot</h3>
+            <p>Built a retrieval-augmented generation system for a US-based legal-tech startup, enabling attorneys to query a corpus of 200,000+ contracts in natural language with cited source passages.</p>
+            <div class="portfolio-metrics">
+              <div class="portfolio-metric">
+                <div class="portfolio-metric-num">200K+</div>
+                <div class="portfolio-metric-label">Documents indexed</div>
+              </div>
+              <div class="portfolio-metric">
+                <div class="portfolio-metric-num">92%</div>
+                <div class="portfolio-metric-label">Retrieval accuracy</div>
+              </div>
+            </div>
+            <div class="portfolio-stack">
+              <span class="service-tag">GPT-4</span>
+              <span class="service-tag">Pinecone</span>
+              <span class="service-tag">LangChain</span>
+              <span class="service-tag">FastAPI</span>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-card fade-up">
+          <div class="portfolio-banner"></div>
+          <div class="portfolio-body">
+            <div class="portfolio-meta">
+              <span class="portfolio-cat">Computer Vision</span>
+              <span class="portfolio-year">2024</span>
+            </div>
+            <h3>Defect Detection for Manufacturing</h3>
+            <p>Deployed a real-time computer vision pipeline for a German industrial client, detecting surface defects on a production line using YOLOv8 with edge inference optimisation on NVIDIA Jetson.</p>
+            <div class="portfolio-metrics">
+              <div class="portfolio-metric">
+                <div class="portfolio-metric-num">30 FPS</div>
+                <div class="portfolio-metric-label">Real-time inference</div>
+              </div>
+              <div class="portfolio-metric">
+                <div class="portfolio-metric-num">98.4%</div>
+                <div class="portfolio-metric-label">Detection precision</div>
+              </div>
+            </div>
+            <div class="portfolio-stack">
+              <span class="service-tag">YOLOv8</span>
+              <span class="service-tag">ONNX</span>
+              <span class="service-tag">TensorRT</span>
+              <span class="service-tag">Docker</span>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-card fade-up">
+          <div class="portfolio-banner"></div>
+          <div class="portfolio-body">
+            <div class="portfolio-meta">
+              <span class="portfolio-cat">MLOps</span>
+              <span class="portfolio-year">2025</span>
+            </div>
+            <h3>End-to-End MLOps Platform</h3>
+            <p>Architected a complete MLOps platform for a Singaporean fintech, automating model training, registry, and deployment for credit-scoring models with full monitoring and drift detection.</p>
+            <div class="portfolio-metrics">
+              <div class="portfolio-metric">
+                <div class="portfolio-metric-num">8</div>
+                <div class="portfolio-metric-label">Models in production</div>
+              </div>
+              <div class="portfolio-metric">
+                <div class="portfolio-metric-num">CI/CD</div>
+                <div class="portfolio-metric-label">Fully automated</div>
+              </div>
+            </div>
+            <div class="portfolio-stack">
+              <span class="service-tag">MLflow</span>
+              <span class="service-tag">Kubernetes</span>
+              <span class="service-tag">Airflow</span>
+              <span class="service-tag">EKS</span>
+            </div>
+          </div>
+        </div>
+        <div class="portfolio-card fade-up">
+          <div class="portfolio-banner"></div>
+          <div class="portfolio-body">
+            <div class="portfolio-meta">
+              <span class="portfolio-cat">NLP / Fine-tuning</span>
+              <span class="portfolio-year">2024</span>
+            </div>
+            <h3>Multi-Language Sentiment Classifier</h3>
+            <p>Fine-tuned a multilingual transformer model for a UK e-commerce client to classify customer reviews across 12 languages, replacing a costly third-party API with an in-house solution.</p>
+            <div class="portfolio-metrics">
+              <div class="portfolio-metric">
+                <div class="portfolio-metric-num">12</div>
+                <div class="portfolio-metric-label">Languages supported</div>
+              </div>
+              <div class="portfolio-metric">
+                <div class="portfolio-metric-num">89%</div>
+                <div class="portfolio-metric-label">F1 score</div>
+              </div>
+            </div>
+            <div class="portfolio-stack">
+              <span class="service-tag">XLM-RoBERTa</span>
+              <span class="service-tag">Hugging Face</span>
+              <span class="service-tag">PyTorch</span>
+              <span class="service-tag">PEFT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section id="process">
+    <div class="container">
+      <div class="section-label">How I work</div>
+      <h2 class="section-title">A transparent, contract-based engagement.</h2>
+      <p class="section-intro">Every project follows a clear, documented process. All work is contracted and invoiced directly under my name — Bikramjit Ghosh — for compliance and payment traceability.</p>
+      <div class="process-list">
+        <div class="process-step">
+          <h4>Discovery & scoping</h4>
+          <p>We start with a call to understand your problem, constraints, and success metrics. I deliver a written scope document.</p>
+        </div>
+        <div class="process-step">
+          <h4>Proposal & contract</h4>
+          <p>You receive a fixed-scope or retainer proposal. On approval, we sign a contract under my name, Bikramjit Ghosh.</p>
+        </div>
+        <div class="process-step">
+          <h4>Build & iterate</h4>
+          <p>Weekly demos, a shared backlog, and version-controlled deliverables. You see progress continuously, not at the end.</p>
+        </div>
+        <div class="process-step">
+          <h4>Deploy & handoff</h4>
+          <p>I ship to your infrastructure, document everything, and provide a knowledge-transfer session so your team owns the system.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section style="padding: 0;">
+    <div class="container">
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-num">6+</div>
+          <div class="stat-label">Years experience</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">40+</div>
+          <div class="stat-label">Projects shipped</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">15+</div>
+          <div class="stat-label">Countries served</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Direct contracting</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="section-label">Get in touch</div>
+        <h2>Let's talk about your AI project.</h2>
+        <p>Whether you have a clearly scoped brief or an open problem to explore, I respond to all enquiries within one business day. All engagements are contracted under my name, Bikramjit Ghosh.</p>
+        <div class="contact-methods">
+          <div class="contact-method">
+            <div class="contact-method-label">Email</div>
+            <div class="contact-method-value"><a href="mailto:MahaVaisnavi996AI@zohomail.in">MahaVaisnavi996AI@zohomail.in</a></div>
+          </div>
+          <div class="contact-method">
+            <div class="contact-method-label">Phone / WhatsApp</div>
+            <div class="contact-method-value"><a href="tel:+918509026353">+91-8509026353</a></div>
+          </div>
+          <div class="contact-method">
+            <div class="contact-method-label">Location</div>
+            <div class="contact-method-value">India (IST, UTC+5:30)</div>
+          </div>
+          <div class="contact-method">
+            <div class="contact-method-label">Response time</div>
+            <div class="contact-method-value">Within 1 business day</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LEGAL: PRIVACY ============ -->
+  <section class="legal-section" id="privacy">
+    <div class="container">
+      <h2>Privacy Policy</h2>
+      <p>This website is operated by <strong>Bikramjit Ghosh</strong>, an individual AI freelancer based in India. This privacy policy describes how I collect, use, and protect information shared through this website.</p>
+
+      <h3>Information I collect</h3>
+      <p>When you contact me through this website or email, I may collect your name, email address, company name, and the details of your enquiry. I do not use cookies, analytics trackers, or advertising pixels on this website.</p>
+
+      <h3>How I use your information</h3>
+      <ul>
+        <li>To respond to your enquiry and discuss potential engagements.</li>
+        <li>To prepare proposals, contracts, and invoices if we enter a working relationship.</li>
+        <li>To maintain records required for tax, accounting, and regulatory compliance under Indian law.</li>
+      </ul>
+
+      <h3>Data storage and retention</h3>
+      <p>Communication records and project documents are stored securely and retained for the period required by Indian tax and FEMA regulations. I do not sell, rent, or share your information with third parties, except where required by law or as necessary to process international payments through regulated payment providers.</p>
+
+      <h3>Your rights</h3>
+      <p>You may request access to, correction of, or deletion of your personal information by emailing <a href="mailto:MahaVaisnavi996AI@zohomail.in">MahaVaisnavi996AI@zohomail.in</a>. I will respond to such requests within 30 days.</p>
+
+      <h3>Contact</h3>
+      <p>For any privacy-related questions, contact <strong>Bikramjit Ghosh</strong> at <a href="mailto:MahaVaisnavi996AI@zohomail.in">MahaVaisnavi996AI@zohomail.in</a>.</p>
+      <p><em>Last updated: 10 August 2026</em></p>
+    </div>
+  </section>
+
+  <!-- ============ LEGAL: TERMS ============ -->
+  <section class="legal-section" id="terms">
+    <div class="container">
+      <h2>Terms of Service</h2>
+      <p>These terms govern the use of this website and the professional services provided by <strong>Bikramjit Ghosh</strong>. By engaging my services, you agree to the terms below.</p>
+
+      <h3>Service provider</h3>
+      <p>All services offered on this website are provided by <strong>Bikramjit Ghosh</strong>, an individual operating as a sole proprietor / independent professional registered in India. This is the legal entity name used for all contracts, invoices, and international payment processing.</p>
+
+      <h3>Engagement and contracting</h3>
+      <ul>
+        <li>Every engagement is governed by a written contract signed by both parties.</li>
+        <li>Contracts are issued under the name <strong>Bikramjit Ghosh</strong>.</li>
+        <li>Scope, deliverables, timelines, and fees are defined in the individual contract and statement of work.</li>
+        <li>No work begins until a signed contract and any required advance payment are received.</li>
+      </ul>
+
+      <h3>Payments</h3>
+      <ul>
+        <li>Invoices are issued by <strong>Bikramjit Ghosh</strong> and are due per the terms specified in the contract.</li>
+        <li>International clients may remit payments via regulated cross-border payment platforms (including XflowPay) or bank wire transfer.</li>
+        <li>All payments must reference the invoice number and the payee name <strong>Bikramjit Ghosh</strong>.</li>
+        <li>The applicable RBI purpose code (typically P0802 or P0807 for software and IT services) will be declared on each receipt.</li>
+      </ul>
+
+      <h3>Intellectual property</h3>
+      <p>Upon receipt of full payment, ownership of custom deliverables created specifically for a client transfers to that client, excluding pre-existing tools, libraries, and frameworks. I retain the right to use general methodologies and non-confidential learnings from the engagement.</p>
+
+      <h3>Confidentiality</h3>
+      <p>I maintain strict confidentiality of all client information, project details, and proprietary data. A mutual NDA is available on request and can be signed before any sensitive information is shared.</p>
+
+      <h3>Limitation of liability</h3>
+      <p>My liability is limited to the fees paid for the specific engagement giving rise to the claim. I am not liable for indirect, consequential, or lost-profit damages.</p>
+
+      <h3>Governing law</h3>
+      <p>These terms and any disputes arising from engagements are governed by the laws of India. Any disputes shall be subject to the exclusive jurisdiction of the courts in India.</p>
+
+      <h3>Contact</h3>
+      <p>For contractual or payment queries, contact <strong>Bikramjit Ghosh</strong> at <a href="mailto:MahaVaisnavi996AI@zohomail.in">MahaVaisnavi996AI@zohomail.in</a>.</p>
+      <p><em>Last updated: 10 August 2026</em></p>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Bikramjit Ghosh</div>
+          <p class="footer-tagline">Independent AI freelancer and machine learning engineer based in India, serving clients worldwide. All engagements are contracted and invoiced under the name Bikramjit Ghosh.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#privacy">Privacy Policy</a></li>
+            <li><a href="#terms">Terms of Service</a></li>
+            <li><a href="mailto:MahaVaisnavi996AI@zohomail.in">Privacy enquiries</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>&copy; 2026 Bikramjit Ghosh. All rights reserved.</div>
+        <div class="owner-verification">Website owner & business name: <strong>Bikramjit Ghosh</strong></div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
